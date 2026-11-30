@@ -1,0 +1,17 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 28 Nov 2026 06:42:48 at https://landrick-shreethemes.vercel.app/layouts/admin/index-crypto.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://landrick-shreethemes.vercel.app/layouts/admin/index-crypto.html -O1 "C:\My Web Sites\Trading" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+06:49:07	Error: 	"Not Found" (404) at link https://landrick-shreethemes.vercel.app/layouts/admin/assets/libs/fullcalendar/main.min.css (from https://landrick-shreethemes.vercel.app/layouts/admin/calendar.html)
+06:49:07	Error: 	"Not Found" (404) at link https://landrick-shreethemes.vercel.app/layouts/admin/agency-blog-detail.html (from https://landrick-shreethemes.vercel.app/layouts/admin/profile.html)
+06:49:07	Error: 	"Not Found" (404) at link https://landrick-shreethemes.vercel.app/layouts/admin/blog-about.html (from https://landrick-shreethemes.vercel.app/layouts/admin/blog-detail.html)
+06:49:07	Error: 	"Not Found" (404) at link https://landrick-shreethemes.vercel.app/layouts/admin/auth-re-password.html (from https://landrick-shreethemes.vercel.app/layouts/admin/ui-modals.html)
+06:49:07	Error: 	"Not Found" (404) at link https://landrick-shreethemes.vercel.app/layouts/admin/auth-signup.html (from https://landrick-shreethemes.vercel.app/layouts/admin/ui-modals.html)
+06:49:07	Error: 	"Not Found" (404) at link https://landrick-shreethemes.vercel.app/layouts/admin/page-terms.html (from https://landrick-shreethemes.vercel.app/layouts/admin/invoice.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 6 minutes 19 seconds : 326 links scanned, 319 files written (29119152 bytes overall) [17265683 bytes received at 45555 bytes/sec], 18582264 bytes transferred using HTTP compression in 169 files, ratio 34%
+(6 errors, 0 warnings, 0 messages)
